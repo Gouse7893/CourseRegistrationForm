@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FORM</title>
+    <link rel="stylesheet" href="./formInfo.css" />
+  </head>
+
+  <body>
+    <h1>Course Registration Form</h1>
+
+    <form action="#" method="post" enctype="multipart/form-data">
+      <fieldset>
+        <legend>Personal Details</legend>
+
+        <table>
+          <tr>
+            <td><label for="fn">First Name</label></td>
+            <td>
+              <input type="text" id="fn" name="fn" placeholder="Ex: Gouse" />
+              <p class="tooltip">ENTER YOUR FIRST NAME</p>
+            </td>
+          </tr>
+
+          <tr>
+            <td><label for="sn">Surname</label></td>
+            <td>
+              <input type="text" id="sn" name="sn" placeholder="M" />
+              <p class="tooltip">ENTER YOUR SURNAME</p>
+            </td>
+          </tr>
+
+          <tr>
+            <td><label for="mob">Mobile Number</label></td>
+            <td>
+              <input type="tel" id="mob" name="mob" placeholder="Ex: 7895222" />
+              <p class="tooltip">ENTER YOUR MOBILE NUMBER</p>
+            </td>
+          </tr>
+
+          <tr>
+            <td><label for="email">Email</label></td>
+            <td>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="ex:gouse@gmail.com"
+                required
+              />
+              <p class="tooltip">ENTER YOUR EMAIL</p>
+
+              <img
+                class="valid"
+                src="https://cdn-icons-png.flaticon.com/128/7698/7698976.png"
+                alt="valid"
+              />
+              <img
+                class="Invalid"
+                src="https://cdn-icons-png.flaticon.com/128/5974/5974759.png"
+                alt="Invalid"
+              />
+            </td>
+          </tr>
+
+          <tr>
+            <td><label for="pwd">Password</label></td>
+            <td>
+              <input type="password" id="pwd" name="pwd" />
+              <p class="tooltip">ENTER YOUR PASSWORD</p>
+            </td>
+          </tr>
+
+          <tr>
+            <td><label for="cpwd">Confirm Password</label></td>
+            <td>
+              <input type="password" id="cpwd" name="cpwd" />
+              <p class="tooltip">CONFIRM YOUR PASSWORD</p>
+            </td>
+          </tr>
+
+          <tr>
+            <td><label for="dob">DOB</label></td>
+            <td><input type="date" id="dob" name="dob" /></td>
+          </tr>
+
+          <!-- ✅ AGE RANGE ADDED -->
+          <tr>
+            <td><label for="age">Age (18–65)</label></td>
+            <td>
+              <input type="range" id="age" name="age" min="18" max="65" />
+            </td>
+          </tr>
+
+          <!-- ✅ RADIO BUTTONS FIXED -->
+          <tr>
+            <td><label>Gender</label></td>
+            <td>
+              <input type="radio" name="gender" value="male" /> Male
+              <input type="radio" name="gender" value="female" /> Female
+              <input type="radio" name="gender" value="others" /> Others
+            </td>
+          </tr>
+
+          <tr>
+            <td><label for="country">Select Country</label></td>
+            <td>
+              <select id="country" name="country">
+                <option>India</option>
+                <option>USA</option>
+                <option>UK</option>
+              </select>
+            </td>
+          </tr>
+
+          <tr>
+            <td><label for="pic">Upload Picture</label></td>
+            <td><input type="file" id="pic" name="pic" /></td>
+          </tr>
+        </table>
+
+        <button type="reset">RESET</button>
+      </fieldset>
+
+      <br />
+
+      <fieldset>
+        <legend>Course Details</legend>
+
+        <table>
+          <tr>
+            <td><label>Select Course</label></td>
+            <td>
+              <select name="course">
+                <option>Java</option>
+                <option>Python</option>
+                <option>Web Development</option>
+              </select>
+            </td>
+          </tr>
+
+          <!-- ✅ CHECKBOXES FIXED -->
+          <tr>
+            <td><label>Delivery Mode</label></td>
+            <td>
+              <input type="checkbox" name="mode" value="online" /> Online
+              <input type="checkbox" name="mode" value="offline" /> Offline
+            </td>
+          </tr>
+
+          <tr>
+            <td><label>Comments</label></td>
+            <td><input type="text" name="comments" /></td>
+          </tr>
+        </table>
+
+        <button type="submit">SUBMIT</button>
+      </fieldset>
+    </form>
+  </body>
+</html>

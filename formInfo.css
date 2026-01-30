@@ -1,0 +1,196 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: black;
+  color: white;
+}
+
+h1 {
+  text-align: center;
+  margin: 20px auto;
+  background: linear-gradient(to right, #07e7e3, #0f7b67);
+  width: 450px;
+  padding: 10px;
+  border-radius: 10px;
+  border: #ffdd04 3px solid;
+  box-shadow: 2px 2px 10px #07e7e3;
+}
+
+form {
+  width: 450px;
+  margin: 20px auto;
+}
+
+fieldset {
+  border-radius: 10px;
+  padding: 25px;
+  background: linear-gradient(to right, #223d55, #0f7b67);
+  border: #ffdd04 3px solid;
+}
+
+legend {
+  font-size: 100%;
+  font-weight: bold;
+  padding: 0 10px;
+  background-color: blanchedalmond;
+  border-radius: 5px;
+  font-family: "Courier New", Courier, monospace;
+  color: black;
+}
+
+table {
+  width: 100%;
+  /* border-collapse: collapse; */
+}
+
+td {
+  padding: 5px;
+}
+
+label {
+  font-weight: bold;
+  font-size: 100%;
+  color: #07e7e3;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  border: 2px solid orchid;
+  border-radius: 5px;
+}
+
+input[type="submit"] {
+  background-color: #07e7e3;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+input[type="submit"]:hover {
+  background-color: #0f7b67;
+  color: white;
+}
+
+select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  border: 2px solid orchid;
+  border-radius: 5px;
+}
+
+textarea {
+  height: 100px;
+  padding: 8px;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  border: 2px solid orchid;
+  border-radius: 5px;
+  resize: vertical;
+}
+
+input {
+  padding: 8px 10px;
+  border-radius: 10px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="tel"],
+input[type="date"] {
+  width: 100%;
+  background: linear-gradient(to right, #223d55, #0f7b67);
+  color: white;
+  font-weight: 500;
+  border: 2px solid orchid;
+}
+
+input[type="checkbox"] {
+  width: 5%;
+}
+
+input:focus {
+  background: rgb(4, 22, 4);
+}
+
+.tooltip {
+  background-color: rgb(69, 61, 61);
+  font-family: "Courier New", Courier, monospace;
+  font-weight: 300;
+  width: fit-content;
+  text-align: center;
+  padding: 5px;
+  border-radius: 5px;
+  font-size: 10px;
+  color: yellow;
+  margin-top: 1px;
+  display: none;
+}
+
+input:focus + p {
+  display: block;
+}
+
+input[type="radio"]:checked {
+  height: 15px;
+  width: 15px;
+}
+
+input[type="radio"]:checked + input {
+  color: yellow;
+  font-size: 20px;
+}
+
+input[type="checkbox"]:checked {
+  height: 15px;
+  width: 15px;
+}
+
+.valid,
+.Invalid {
+  height: 10px;
+  width: 10px;
+  margin: 3px;
+  display: none;
+}
+
+input[type="email"]:valid + .valid {
+  display: inline;
+}
+
+input[type="email"]:invalid + .valid + .Invalid {
+  display: inline;
+}
+
+button {
+  padding: 10px 15px;
+  border-radius: 10px;
+  background-color: #07e7e3;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  border: none;
+}
+
+/* RADIO BUTTONS HORIZONTAL ALIGNMENT */
+input[type="radio"] {
+  width: auto;
+  margin-right: 5px;
+  vertical-align: middle;
+}
+
+td input[type="radio"] {
+  display: inline-block;
+}
